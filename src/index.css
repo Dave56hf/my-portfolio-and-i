@@ -1,35 +1,3 @@
-@import "tailwindcss";
-
-:root {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-.background {
-  background-color: black;
-}
-
-/* This overlay creates the blur effect */
-.background::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  /* top-0 right-0 bottom-0 left-0 */
-  background-image: inherit;
-  /* copy the same image */
-  background-size: inherit;
-  background-position: inherit;
-  background-repeat: inherit;
-  filter: blur(0.8rem);
-  /* ← your blur amount */
-  opacity: 0.9;
-  /* adjust for desired darkness/brightness */
-  z-index: 0;
-}
-
-/* Make sure your content stays above the blurred layer */
-.background>* {
-  position: relative;
-  z-index: 1;
-}
+html { min-width: 320px; }
+body { min-width: 320px; margin: 0; }
+#root { min-height: 100vh; }
