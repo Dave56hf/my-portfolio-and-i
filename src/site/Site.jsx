@@ -5,7 +5,7 @@ import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
 import Work from "./components/Work.jsx";
 import Process from "./components/Skills.jsx";
-import Playground from "./components/Playground.jsx";
+import Templates from "./components/Templates.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import CaseStudy from "./components/CaseStudy.jsx";
@@ -26,7 +26,7 @@ export default function Site() {
         <About />
         <Work />
         <Process />
-        <Playground />
+        <Templates />
         <Contact />
       </main>
       <Footer />

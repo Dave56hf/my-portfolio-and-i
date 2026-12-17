@@ -4,7 +4,7 @@ const links = [
   { label: "Home", href: "/#top", id: "top" },
   { label: "About", href: "/#about", id: "about" },
   { label: "Work", href: "/#work", id: "work" },
-  { label: "Playground", href: "/#playground", id: "playground" },
+  { label: "Templates", href: "/#templates", id: "templates" },
 ];
 
 export default function Header({ active = "top" }) {
